@@ -149,6 +149,7 @@ Android 源码、进阶、音视频。
 | 41 | 音视频开发进阶指南 | 323.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/android/20c44f164243f665b4be727696dde5e0.pdf) |
 | 42 | 高性能Android应用开发 | 19.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/android/b9185e559a49f9c82a35790cfab90587.pdf) |
 | 43 | 高级Android开发强化实战 | 216.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/android/6446d4701e593122a142e39c1d337172.pdf) |
+| 44 | Android开发高手课-张绍文 | 66.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/android/d3cb9886ee288268b56da95fa6b5ccc6.pdf) |
 
 </details>
 
@@ -172,33 +173,35 @@ Android 源码、进阶、音视频。
 | 11 | PyTorch 1.0 Bringing research and production<br />together Presentation | 7.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/50f8cd77747c379b5e5f0d38c212b062.pdf) |
 | 12 | scikit-learn机器学习：常用算法原理及编程实战 | 21.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/79e67f557fe4555b7926141d31c85630.pdf) |
 | 13 | Spark机器学习 | 9.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/169f4011cadd2606543fe24e9be70d6c.pdf) |
-| 14 | Spark高级数据分析 | 18.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/c2ee7b797c560bebfe7d34731ddd1d08.pdf) |
-| 15 | StatQuest图解机器学习 | 92.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/15925b5299c726726045baede5d1500d.pdf) |
-| 16 | StatQuest图解神经网络与深度学习 | 287.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/84c08240fad3f34ed45568fafb8f14fc.pdf) |
-| 17 | TensorFlow 官方文档中文版 | 6.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/0ee13862237f1e758755dffdc209a3c9.pdf) |
-| 18 | 人工智能基础课-王天一 | 13.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/1c9a359fc5c79f3211609588089a13d3.pdf) |
-| 19 | 人工智能通识基础 | 115.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/0e6a81ea5f7d02513180eac06b1bd700.pdf) |
-| 20 | 实战Google深度学习框架 | 96.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/b729f771d05ce848e4312a8541b95abc.pdf) |
-| 21 | 支持向量机通俗导论（理解SVM的三层境界）Latex版 | 1.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/bc44d1ae31abf3dc85232cd5597f9dd3.pdf) |
-| 22 | 机器学习-周志华 | 39.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/e9c100526385796e91cc7d774752b66e.pdf) |
-| 23 | 机器学习-汤姆・米切尔 | 3.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/79d18dcd84f8842d2a868598c5fa326b.pdf) |
-| 24 | 机器学习之实用案例解析 | 35.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/5609cdba58ea03fab720c2a1752cd6ca.pdf) |
-| 25 | 机器学习及其应用 | 32.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/03d7284396bfad593b62dbdad846c738.pdf) |
-| 26 | 机器学习导论 | 97.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/9c94bfc11673a90be1fa3ae3200b1b94.pdf) |
-| 27 | 机器学习算法原理与编程实践 | 3.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/2a467b909f36a4656df93821acb4d99f.pdf) |
-| 28 | 机器学习训练秘籍-中文-吴恩达 | 5.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/6f4d1836d8c41233e315f981881deb4e.pdf) |
-| 29 | 机器学习训练秘籍-英文-吴恩达 | 4.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/9e8f77e479d4500e7b1f65b2be9fce44.pdf) |
-| 30 | 深度学习 | 38.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/fdf47eaad7b836d57a4fa01c6f0c9883.pdf) |
-| 31 | 深度学习入门之PyTorch.廖星宇(详细书签) | 60.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/10ba3ebb3f4aa23b70fe0ea406e3c924.pdf) |
-| 32 | 深度学习基础教程-斯坦福大学 | 9.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/2e1cf57152de2ab81cfd0687c2749b23.pdf) |
-| 33 | 深度学习（英文版） | 23.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/fe615a68c3b8c5e2d2f32035e996c5bf.pdf) |
-| 34 | 理解深度学习-Simon J.D.Prince | 143.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/dccd56454a5f3c0d47f3605a046ee12d.pdf) |
-| 35 | 神经网络和深度学习 | 3.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/65577f53b75b3a1df2deebceb324abd6.pdf) |
-| 36 | 统计学习导论基于R应用中文版 | 18.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/123d494264e2058e641c36d96af3a626.pdf) |
-| 37 | 统计学习方法 | 17.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/e558de0f154f2d01e401fe07be90de41.pdf) |
-| 38 | 解析卷积神经网络—深度学习实践手册 | 49.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/376021eed8647512e3e1e0b1a58fdff3.pdf) |
-| 39 | 迁移学习简明手册 | 3.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/b3f8921b1a6a9743f55e45b6772e4563.pdf) |
-| 40 | 面向机器智能的TensorFlow实践 | 24.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/f108f5bdfb89b1d47a7cbb484d932ebe.pdf) |
+| 14 | StatQuest图解机器学习 | 92.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/15925b5299c726726045baede5d1500d.pdf) |
+| 15 | StatQuest图解神经网络与深度学习 | 287.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/84c08240fad3f34ed45568fafb8f14fc.pdf) |
+| 16 | TensorFlow 官方文档中文版 | 6.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/0ee13862237f1e758755dffdc209a3c9.pdf) |
+| 17 | 人工智能基础课-王天一 | 13.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/1c9a359fc5c79f3211609588089a13d3.pdf) |
+| 18 | 人工智能通识基础 | 115.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/0e6a81ea5f7d02513180eac06b1bd700.pdf) |
+| 19 | 实战Google深度学习框架 | 96.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/b729f771d05ce848e4312a8541b95abc.pdf) |
+| 20 | 支持向量机通俗导论（理解SVM的三层境界）Latex版 | 1.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/bc44d1ae31abf3dc85232cd5597f9dd3.pdf) |
+| 21 | 机器学习-周志华 | 39.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/e9c100526385796e91cc7d774752b66e.pdf) |
+| 22 | 机器学习-汤姆・米切尔 | 3.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/79d18dcd84f8842d2a868598c5fa326b.pdf) |
+| 23 | 机器学习之实用案例解析 | 35.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/5609cdba58ea03fab720c2a1752cd6ca.pdf) |
+| 24 | 机器学习及其应用 | 32.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/03d7284396bfad593b62dbdad846c738.pdf) |
+| 25 | 机器学习导论 | 97.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/9c94bfc11673a90be1fa3ae3200b1b94.pdf) |
+| 26 | 机器学习算法原理与编程实践 | 3.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/2a467b909f36a4656df93821acb4d99f.pdf) |
+| 27 | 机器学习训练秘籍-中文-吴恩达 | 5.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/6f4d1836d8c41233e315f981881deb4e.pdf) |
+| 28 | 机器学习训练秘籍-英文-吴恩达 | 4.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/9e8f77e479d4500e7b1f65b2be9fce44.pdf) |
+| 29 | 深度学习 | 38.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/fdf47eaad7b836d57a4fa01c6f0c9883.pdf) |
+| 30 | 深度学习入门之PyTorch.廖星宇(详细书签) | 60.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/10ba3ebb3f4aa23b70fe0ea406e3c924.pdf) |
+| 31 | 深度学习基础教程-斯坦福大学 | 9.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/2e1cf57152de2ab81cfd0687c2749b23.pdf) |
+| 32 | 深度学习（英文版） | 23.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/fe615a68c3b8c5e2d2f32035e996c5bf.pdf) |
+| 33 | 理解深度学习-Simon J.D.Prince | 143.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/dccd56454a5f3c0d47f3605a046ee12d.pdf) |
+| 34 | 神经网络和深度学习 | 3.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/65577f53b75b3a1df2deebceb324abd6.pdf) |
+| 35 | 统计学习导论基于R应用中文版 | 18.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/123d494264e2058e641c36d96af3a626.pdf) |
+| 36 | 统计学习方法 | 17.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/e558de0f154f2d01e401fe07be90de41.pdf) |
+| 37 | 解析卷积神经网络—深度学习实践手册 | 49.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/376021eed8647512e3e1e0b1a58fdff3.pdf) |
+| 38 | 迁移学习简明手册 | 3.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/b3f8921b1a6a9743f55e45b6772e4563.pdf) |
+| 39 | 面向机器智能的TensorFlow实践 | 24.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/f108f5bdfb89b1d47a7cbb484d932ebe.pdf) |
+| 40 | 机器学习实践：测试驱动的开发方法 | 18.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/5d3aad6273d7533a3a457650c598a2de.pdf) |
+| 41 | 终极算法 | 2.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/fc73b2b5473a724df5c0b00a891d1bde.pdf) |
+| 42 | 智能方法及应用 | 48.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1896e9a229148643cf9dcbee71d290c9.pdf) |
 
 </details>
 
@@ -213,25 +216,24 @@ Android 源码、进阶、音视频。
 | 2 | 剑指Offer（第2版） | 26.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/c5363dd9952fbbc56bc8ded270825209.pdf) |
 | 3 | 图解数据结构-使用Java | 247.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/f15adb60a2d3f2eb9bb78ee2a3916160.pdf) |
 | 4 | 常用数据结构必知必会-王争 | 0.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/13db74acf043c5a14fccfbf52e2d737f.pdf) |
-| 5 | 数据挖掘概念与技术 | 447.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/b9eabaf6c220887f14a3affe9d0c1bea.pdf) |
-| 6 | 数据结构与算法之美-王争 | 51.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/f75dbc70b3703f38e6f9e79f05ed753c.pdf) |
-| 7 | 数据结构与算法分析 Java语言描述 | 267.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/e93f0e21ce59974e4d8863344dc4e415.pdf) |
-| 8 | 数据结构与算法分析 java语言描述（原书第3版） | 47.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/30702550f911c51e06619939337b1169.pdf) |
-| 9 | 数据结构与算法分析Java语言描述第3版 | 112.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/ead6e678533cd23b582dadf0ce07a927.pdf) |
-| 10 | 数据结构与算法经典问题解析：Java语言描述第2版 | 261.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/9bdfdbf7413b48603ca7946f3a979476.pdf) |
-| 11 | 程序员的数学2概率统计 | 32.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/7aa7066b122dc8156f40e58bdba06289.pdf) |
-| 12 | 程序员的数学3线性代数 | 107.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/5d0dff4289d62a8f4a4287ae672bb63a.pdf) |
-| 13 | 程序员的数学 | 17.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/3826e13d1f7477cc76489465941fb37c.pdf) |
-| 14 | 程序员的算法趣题 | 7.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/64728dca5e44cd60cfa4a0fb0aa67371.pdf) |
-| 15 | 算法第4版 | 181.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/ad230800fc8dc85ce43027e948ab1be1.pdf) |
-| 16 | 算法与数据结构题目最优解 | 80.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/0e867ec4be15ca505ec4b1f9feed21e4.pdf) |
-| 17 | 算法图解 | 17.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/b4a7b8c2975dc22d6ef9292c9fe5486c.pdf) |
-| 18 | 算法基础打开算法之门 | 17.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/801365c970fcd79dddbb857a0f743595.pdf) |
-| 19 | 算法导论 | 65.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/819fa88d792f5f882271cb97ebedad11.pdf) |
-| 20 | 算法竞赛入门经典完整版 | 38.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/1933241ed7ed647b58e5517229c6f942.pdf) |
-| 21 | 趣学算法 | 14.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/54b58194aba08d728beffe605c5e1afe.pdf) |
-| 22 | 遗传算法原理及应用 | 5.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/c42c658f20a7ae4336771d6e08e3429b.pdf) |
-| 23 | 高效算法：竞赛、应试与提高必修128例 | 7.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/f5875d363685cf65f7213d407ed7dde1.pdf) |
+| 5 | 数据结构与算法之美-王争 | 51.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/f75dbc70b3703f38e6f9e79f05ed753c.pdf) |
+| 6 | 数据结构与算法分析 Java语言描述 | 267.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/e93f0e21ce59974e4d8863344dc4e415.pdf) |
+| 7 | 数据结构与算法分析 java语言描述（原书第3版） | 47.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/30702550f911c51e06619939337b1169.pdf) |
+| 8 | 数据结构与算法分析Java语言描述第3版 | 112.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/ead6e678533cd23b582dadf0ce07a927.pdf) |
+| 9 | 数据结构与算法经典问题解析：Java语言描述第2版 | 261.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/9bdfdbf7413b48603ca7946f3a979476.pdf) |
+| 10 | 程序员的数学2概率统计 | 32.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/7aa7066b122dc8156f40e58bdba06289.pdf) |
+| 11 | 程序员的数学3线性代数 | 107.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/5d0dff4289d62a8f4a4287ae672bb63a.pdf) |
+| 12 | 程序员的数学 | 17.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/3826e13d1f7477cc76489465941fb37c.pdf) |
+| 13 | 程序员的算法趣题 | 7.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/64728dca5e44cd60cfa4a0fb0aa67371.pdf) |
+| 14 | 算法第4版 | 181.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/ad230800fc8dc85ce43027e948ab1be1.pdf) |
+| 15 | 算法与数据结构题目最优解 | 80.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/0e867ec4be15ca505ec4b1f9feed21e4.pdf) |
+| 16 | 算法图解 | 17.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/b4a7b8c2975dc22d6ef9292c9fe5486c.pdf) |
+| 17 | 算法基础打开算法之门 | 17.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/801365c970fcd79dddbb857a0f743595.pdf) |
+| 18 | 算法导论 | 65.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/819fa88d792f5f882271cb97ebedad11.pdf) |
+| 19 | 算法竞赛入门经典完整版 | 38.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/1933241ed7ed647b58e5517229c6f942.pdf) |
+| 20 | 趣学算法 | 14.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/54b58194aba08d728beffe605c5e1afe.pdf) |
+| 21 | 遗传算法原理及应用 | 5.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/c42c658f20a7ae4336771d6e08e3429b.pdf) |
+| 22 | 高效算法：竞赛、应试与提高必修128例 | 7.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/f5875d363685cf65f7213d407ed7dde1.pdf) |
 
 </details>
 
@@ -247,13 +249,13 @@ Android 源码、进阶、音视频。
 | 3 | 深入理解计算机系统第2版 | 381.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/8625e0115fc8f11789494302e0dab283.pdf) |
 | 4 | 深入理解计算机系统第3版 | 85.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/2fcbfa6ea3175961fdb471632c4c5502.pdf) |
 | 5 | 深入理解计算机系统 | 59.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/32aaca273733016d33ce9a0f89f87e7c.pdf) |
-| 6 | 深入理解计算机网络 | 492.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/35de8b0537f73524c9a6b038d8a3aa09.pdf) |
-| 7 | 现代操作系统第3版 | 721.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/e7b497d36fc444bfd8e648ce2a219a9c.pdf) |
-| 8 | 现代操作系统第三版高清 | 84.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/23db3a102b0c5fb1b519aac0642949d4.pdf) |
-| 9 | 编译原理 - ALFRED V.AHO MONICA S.LAM RAVI<br />SETHI等著 | 197.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/ce9a957a816d1d45c7a9e72da0c49c6b.pdf) |
-| 10 | 编译原理 | 55.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/a369ca8b8efcd4d2ceb853faa54e5642.pdf) |
-| 11 | 计算机程序的构造和解释第2版 | 417.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/4556d0b5f9e9ffcab5d03b56e7b74fec.pdf) |
-| 12 | 计算机组成与体系结构：性能设计第8版 | 259.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/9c0df958cc2e4cee2312d26012450daf.pdf) |
+| 6 | 现代操作系统第3版 | 721.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/e7b497d36fc444bfd8e648ce2a219a9c.pdf) |
+| 7 | 现代操作系统第三版高清 | 84.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/23db3a102b0c5fb1b519aac0642949d4.pdf) |
+| 8 | 编译原理 - ALFRED V.AHO MONICA S.LAM RAVI<br />SETHI等著 | 197.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/ce9a957a816d1d45c7a9e72da0c49c6b.pdf) |
+| 9 | 编译原理 | 55.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/a369ca8b8efcd4d2ceb853faa54e5642.pdf) |
+| 10 | 计算机程序的构造和解释第2版 | 417.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/4556d0b5f9e9ffcab5d03b56e7b74fec.pdf) |
+| 11 | 计算机组成与体系结构：性能设计第8版 | 259.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/9c0df958cc2e4cee2312d26012450daf.pdf) |
+| 12 | 汇编语言程序设计 | 270.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/5260e31755d53e64aef94cd27339e005.pdf) |
 
 </details>
 
@@ -320,6 +322,7 @@ JS、CSS、浏览器、性能优化。
 | 14 | 瞬间之美：Web界面设计如何让用户心动 | 22.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/frontend/3e57e17da9166fe4632c437d11de4701.pdf) |
 | 15 | 网站搜索设计：兼顾SEO及可用性的网站设计心得 | 21.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/frontend/90198d8ffc526822d27e5880c3284189.pdf) |
 | 16 | 高性能 JAVASCRIPT | 52.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/frontend/434bb540ba80f1a441ce9a932ced1e74.pdf) |
+| 17 | 数据可视化实战：使用D3设计交互式图表 | 7.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/6490ebf66cfbb38d166c758d0dfd788f.pdf) |
 
 </details>
 
@@ -341,6 +344,7 @@ HTTP、TCP/IP、网络协议。
 | 9 | 计算机网络 | 67.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/http/86e44f660407d12d5c3899e6cc3b83d4.pdf) |
 | 10 | 计算机网络教程：自顶向下方法 | 30.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/http/a418fe27153d5571ef312c06aa4f5230.pdf) |
 | 11 | 趣谈网络协议-刘超 | 72.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/http/2c2a37b6947f2b225f3b36d5b839d310.pdf) |
+| 12 | 深入理解计算机网络 | 492.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/35de8b0537f73524c9a6b038d8a3aa09.pdf) |
 
 </details>
 
@@ -375,6 +379,11 @@ Spark、Hadoop、数据中台。
 | 8 | 强化学习在阿里的技术演进与业务创新 | 19.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/bigdata/3be8d656c0af2dd99e07cda27d184be3.pdf) |
 | 9 | 推荐系统实践 | 20.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/bigdata/60c2cac51693de6ab3b77df7e6137e9b.pdf) |
 | 10 | 白话大数据与机器学习 | 71.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/bigdata/623fd8f45e262432677900e007dbc1bf.pdf) |
+| 11 | Mahout实战（PDF代码为图片格式） | 13.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/53990abdb7aae1e1db2db5c47a62a20e.pdf) |
+| 12 | 数据科学实战 | 64.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/dce3cc083bb22f0134f7dc431317a51d.pdf) |
+| 13 | 命令行中的数据科学 | 11.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/9db64e63f3f81de54d3c05684831f1b9.pdf) |
+| 14 | Spark高级数据分析 | 18.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/c2ee7b797c560bebfe7d34731ddd1d08.pdf) |
+| 15 | 数据挖掘概念与技术 | 447.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/b9eabaf6c220887f14a3affe9d0c1bea.pdf) |
 
 </details>
 
@@ -390,6 +399,18 @@ Spark、Hadoop、数据中台。
 | 3 | 产品经理那些事儿 | 18.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/a2c5c92675ebad53bdab66bff326383e.pdf) |
 | 4 | 产品经理面试宝典 | 11.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/6cb5ca696d9419a44ad82d2a9259899b.pdf) |
 | 5 | 亲爱的界面——让用户乐于使用、爱不释手 | 13.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/e145d9db198272dff420fdbd8faa3681.pdf) |
+| 6 | 结网@改变世界的互联网产品经理（修订版） | 31.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/57aab24e028bf69cfe30ecf11cd8e63b.pdf) |
+| 7 | 谷歌和亚马逊如何做产品 | 6.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/c21ca817fa56c21afcc61abb068719ff.pdf) |
+| 8 | 影响力：让网站内容打动访客 | 10.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/adf641bea3dce3eb133d56dd3519f917.pdf) |
+| 9 | 影响地图：让你的软件产生真正的影响力 | 5.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/b72682df863a990a92eb0dfdd531c72e.pdf) |
+| 10 | 微交互：细节设计成就卓越产品 | 11.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/2e93f0c74d9338c3016ad34d61f480a9.pdf) |
+| 11 | 易用为王：改进产品设计的10个策略 | 44.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/b5468cf583808551dd98256a31d8c0a3.pdf) |
+| 12 | 简约至上 | 26.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/5ccd96eccc079a28a5b753e2e98d767d.pdf) |
+| 13 | 贴心设计：打造高可用性的移动产品 | 40.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/79d6adabfaebe36f61d5e78b9855ea15.pdf) |
+| 14 | 精益设计：设计团队如何改善用户体验 | 11.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1d75e56bdf1a50b1f5dc123b899a81d3.pdf) |
+| 15 | 图解网站分析（修订版）：让流量倍增的网站<br />优化方法 | 12.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/4ee863e4214ffc256f7248b90de0d970.pdf) |
+| 16 | 精益数据分析 | 19.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/c05b300aa1403325cea0a31aa55f2a3d.pdf) |
+| 17 | 视不可当：信息图与可视化传播 | 29.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/f1a6d160345e7c2a02437a292fb8c6a2.pdf) |
 
 </details>
 
@@ -483,85 +504,65 @@ Spark、Hadoop、数据中台。
 | 1 | Git高手之路 | 263.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/2449a48bae6bc81895e3e3ad3052c58e.pdf) |
 | 2 | Go语言核心36讲-郝林 | 29.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/d7a639ed94fdb5282ca179297e23c6c5.pdf) |
 | 3 | LBS应用开发（PDF代码为图片格式） | 14.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/dee6b5b2069aba315357df51ff0d3f48.pdf) |
-| 4 | Mahout实战（PDF代码为图片格式） | 13.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/53990abdb7aae1e1db2db5c47a62a20e.pdf) |
-| 5 | Mathematics for Computer Science - 2017 | 12.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/70cd8ddfd1120208338d70f8da7607ce.pdf) |
-| 6 | The Matrix Cookbook（矩阵手册） | 1.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/62f19d0ce4fc35aee50e824f37d2707f.pdf) |
-| 7 | UNIX 网络编程卷1套接口API 第3版 | 673.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/5609ac801e2a1ec44311d72f440fe2a2.pdf) |
-| 8 | UNIX网络编程卷2进程间通信第2版 | 183.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/229ad3adb089bff4e46a4ae804d0661f.pdf) |
-| 9 | 一线架构师实践指南（温昱） | 3.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/97c98fd341226b7c793341d489d98a22.pdf) |
-| 10 | 七周七语言：理解多种编程范型 | 6.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/b22f5ded449b67382f4a578c48a1a78f.pdf) |
-| 11 | 大白话概率论-武辰 | 361.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/eec00ac20f8f9d77ba060b22b5e5b398.pdf) |
-| 12 | 代码之美 | 145.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/82d9c04aed5c0cb454333acfe791a3ee.pdf) |
-| 13 | 代码之髓：编程语言核心概念 | 17.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/dbcd1b73f0df5f36c6c9ae1d3ee6f9d1.pdf) |
-| 14 | 代码大全第2版 | 539.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1e2c47659c094e64d67a7c927f5da39c.pdf) |
-| 15 | 代码整洁之道 Clean Code | 22.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/bcc5ff8f4bd2acbe1e8486d824810bce.pdf) |
-| 16 | 代码整洁之道程序员的职业素养 | 23.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/26391610fd344db78bcabf7ed6910b26.pdf) |
-| 17 | 代码整洁之道 | 257.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/55981d7ee4fbb482eeff80e682c452b1.pdf) |
-| 18 | 任天堂传奇：游戏产业之王者归来 | 20.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/7f8c575b79e9895fcff8680bd51bc35f.pdf) |
-| 19 | 区块链供应链金融 | 175.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/242a24110587a80f7d7460053e9d5232.pdf) |
-| 20 | 博弈论 | 5.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/e25abbe9a69855de9a7385d9bf0e3ac2.pdf) |
-| 21 | 历史上最伟大的10个方程 | 17.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/069f77450fb253337e60ce2d4f59dbcf.pdf) |
-| 22 | 可能与不可能的边界：P NP问题趣史 | 5.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/e15a7d3137affaf676eecb80c0c77661.pdf) |
-| 23 | 命令行中的数据科学 | 11.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/9db64e63f3f81de54d3c05684831f1b9.pdf) |
-| 24 | 图解网站分析（修订版）：让流量倍增的网站<br />优化方法 | 12.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/4ee863e4214ffc256f7248b90de0d970.pdf) |
-| 25 | 学习R | 31.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/227d91d92f8219851d8992da07b069f1.pdf) |
-| 26 | 学习正则表达式 | 16.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/ac3f440a07a5f7e88ca96053855eb5fe.pdf) |
-| 27 | 实战Cradle | 44.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/4ccb3d1aecd38d26d290b078936abf22.pdf) |
-| 28 | 度量：一首献给数学的情歌 | 10.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/9c22cbd7fab9b4c662f10484c145a310.pdf) |
-| 29 | 建筑中的数学之旅 | 32.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/33deb73efc5e44a25a0100adf8e81c7e.pdf) |
-| 30 | 影响力：让网站内容打动访客 | 10.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/adf641bea3dce3eb133d56dd3519f917.pdf) |
-| 31 | 影响地图：让你的软件产生真正的影响力 | 5.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/b72682df863a990a92eb0dfdd531c72e.pdf) |
-| 32 | 微交互：细节设计成就卓越产品 | 11.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/2e93f0c74d9338c3016ad34d61f480a9.pdf) |
-| 33 | 微积分的历程：从牛顿到勒贝格 | 7.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/277fab0ec88e0212ee80217bacca1642.pdf) |
-| 34 | 思考的乐趣：Matrix67数学笔记 | 8.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/b32fbf104aa0913238eb3b1d85275d60.pdf) |
-| 35 | 揭示宇宙奥秘的13个常数 | 19.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/82cf3383005ff1e719759a31fa93e9e8.pdf) |
-| 36 | 数学那些事儿 | 17.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/f4c2b6dd250dfcca9152946870fc437e.pdf) |
-| 37 | 数据可视化实战：使用D3设计交互式图表 | 7.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/6490ebf66cfbb38d166c758d0dfd788f.pdf) |
-| 38 | 数据科学实战 | 64.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/dce3cc083bb22f0134f7dc431317a51d.pdf) |
-| 39 | 易用为王：改进产品设计的10个策略 | 44.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/b5468cf583808551dd98256a31d8c0a3.pdf) |
-| 40 | 智能方法及应用 | 48.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1896e9a229148643cf9dcbee71d290c9.pdf) |
-| 41 | 有趣的统计：75招学会数据分析 | 10.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/b325e3591e948780718bab3b01d2c6c4.pdf) |
-| 42 | 机器学习实践：测试驱动的开发方法 | 18.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/5d3aad6273d7533a3a457650c598a2de.pdf) |
-| 43 | 架构之美 | 51.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1659a11025f25caa4976de68820ea6d6.pdf) |
-| 44 | 架构整洁之道-Robert C.Martin | 7.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/857b0b87688c8e4bc66acef395128c3b.pdf) |
-| 45 | 汇编语言程序设计 | 270.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/5260e31755d53e64aef94cd27339e005.pdf) |
-| 46 | 泛函分析基础 | 6.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/a4b96db9c89ccff5b3aa9dedc345a2b8.pdf) |
-| 47 | 浴缸里的惊叹：256道让你恍然大悟的趣题 | 13.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1d024215c355d514f9404b9f4a1386d1.pdf) |
-| 48 | 深入浅出区块链-陈浩 | 23.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/bdc64b07d25305fb5494ee1e279d3584.pdf) |
-| 49 | 矩阵分析 | 36.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/01310798e991ccdc17639a2fa46413a1.pdf) |
-| 50 | 程序员必读之软件架构 | 13.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/d41b38b08f51ea22040ef81356dac989.pdf) |
-| 51 | 程序员自我修养 | 30.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/7b55c40cad019de0203aae7e11b06dff.pdf) |
-| 52 | 程序员面试逻辑题解析 | 20.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/e23f64f35fd330b870915bfac47d96e2.pdf) |
-| 53 | 简约之美：软件设计之道 | 6.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/8b8c10110b95d78270823a12fd050f85.pdf) |
-| 54 | 简约至上 | 26.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/5ccd96eccc079a28a5b753e2e98d767d.pdf) |
-| 55 | 精益数据分析 | 19.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/c05b300aa1403325cea0a31aa55f2a3d.pdf) |
-| 56 | 精益设计：设计团队如何改善用户体验 | 11.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1d75e56bdf1a50b1f5dc123b899a81d3.pdf) |
-| 57 | 系统化思维导论 | 21.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/3094729e783bbe9ff280e2e21f84442b.pdf) |
-| 58 | 终极算法 | 2.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/fc73b2b5473a724df5c0b00a891d1bde.pdf) |
-| 59 | 结网@改变世界的互联网产品经理（修订版） | 31.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/57aab24e028bf69cfe30ecf11cd8e63b.pdf) |
-| 60 | 统计思维：程序员数学之概率统计（第2版） | 11.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/c8ea8487d7c350738d406db17b1bae65.pdf) |
-| 61 | 编程之美-微软技术面试心得 | 170.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/2bff7ed588d6371419dfc0a8b4b5f701.pdf) |
-| 62 | 编程之美 | 36.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/9fd0578295e507ea8afd9a5686480e8f.pdf) |
-| 63 | 编程珠玑第2版 | 43.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/bbd6ae8eb5fc01fff1e599d9915c1f3a.pdf) |
-| 64 | 自然计算：DNA、量子比特和智能机器的未来 | 22.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/214ecab4cbafd8cb13d5dedeeb054127.pdf) |
-| 65 | 视不可当：信息图与可视化传播 | 29.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/f1a6d160345e7c2a02437a292fb8c6a2.pdf) |
-| 66 | 计算机科学中的数学：信息与智能时代的必修课<br />(Eric Lehman, F Thomson Leighton, Albert R Meyer etc.) | 205.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1072491655bb952a49bf8b07b9efe7b6.pdf) |
-| 67 | 计算的本质：深入剖析程序和计算机 | 19.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/0c1b99ccac0154f174f948b6547ea57f.pdf) |
-| 68 | 设计模式之美-王争 | 57.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/fc972cebb5abdc42a3b9cda20e8ffe6d.pdf) |
-| 69 | 证明达尔文：进化和生物创造性的一个数学理论 | 7.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/2365d3bd42140c78a33872def3828ae9.pdf) |
-| 70 | 调试九法：软硬件错误的排查之道 | 11.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/eecbc08513a459d6c5a96b09eedd0783.pdf) |
-| 71 | 谷歌和亚马逊如何做产品 | 6.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/c21ca817fa56c21afcc61abb068719ff.pdf) |
-| 72 | 贴心设计：打造高可用性的移动产品 | 40.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/79d6adabfaebe36f61d5e78b9855ea15.pdf) |
-| 73 | 软件之道——软件开发争议问题剖析 | 25.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/729888cc5c336cd19b5b0ece34fe9570.pdf) |
-| 74 | 软件开发与创新：ThoughtWorks文集（续集）<br />（PDF 代码为图片格式） | 5.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/826ded4a847fd831efd0f4817cc752cb.pdf) |
-| 75 | 软件开发沉思录：ThoughtWorks文集<br />（PDF代码为图片格式） | 6.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/5224fd6b22750bc02741c1686f6b5f85.pdf) |
-| 76 | 软件故事：谁发明了那些经典的编程语言 | 9.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/e4f1b47fc4a1fd7eaaba523cb73495ec.pdf) |
-| 77 | 软件架构设计第2版 | 3.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/c9a09d90ee44f4c4dab99e8a89978d2c.pdf) |
-| 78 | 软件架构设计程序员向架构师转型必备 | 27.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/80501888e26769a3bcf53652aa7d51bd.pdf) |
-| 79 | 软件测试实战：微软技术专家经验总结 | 20.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/978b7b88d17fbe9102ece496a273d82e.pdf) |
-| 80 | 软件调试的艺术（PDF代码为图片格式） | 15.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/16c295ce07fdbdb70b774549788588fd.pdf) |
-| 81 | 迷茫的旅行商：一个无处不在的计算机算法问题 | 41.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/03da21c24d42fb4d4aad1c01b55866bd.pdf) |
-| 82 | 重构：改善既有代码的设计 | 157.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1a284b69b3647e078f3a890087f60897.pdf) |
+| 4 | Mathematics for Computer Science - 2017 | 12.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/70cd8ddfd1120208338d70f8da7607ce.pdf) |
+| 5 | The Matrix Cookbook（矩阵手册） | 1.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/62f19d0ce4fc35aee50e824f37d2707f.pdf) |
+| 6 | UNIX 网络编程卷1套接口API 第3版 | 673.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/5609ac801e2a1ec44311d72f440fe2a2.pdf) |
+| 7 | UNIX网络编程卷2进程间通信第2版 | 183.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/229ad3adb089bff4e46a4ae804d0661f.pdf) |
+| 8 | 一线架构师实践指南（温昱） | 3.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/97c98fd341226b7c793341d489d98a22.pdf) |
+| 9 | 七周七语言：理解多种编程范型 | 6.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/b22f5ded449b67382f4a578c48a1a78f.pdf) |
+| 10 | 大白话概率论-武辰 | 361.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/eec00ac20f8f9d77ba060b22b5e5b398.pdf) |
+| 11 | 代码之美 | 145.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/82d9c04aed5c0cb454333acfe791a3ee.pdf) |
+| 12 | 代码之髓：编程语言核心概念 | 17.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/dbcd1b73f0df5f36c6c9ae1d3ee6f9d1.pdf) |
+| 13 | 代码大全第2版 | 539.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1e2c47659c094e64d67a7c927f5da39c.pdf) |
+| 14 | 代码整洁之道 Clean Code | 22.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/bcc5ff8f4bd2acbe1e8486d824810bce.pdf) |
+| 15 | 代码整洁之道程序员的职业素养 | 23.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/26391610fd344db78bcabf7ed6910b26.pdf) |
+| 16 | 代码整洁之道 | 257.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/55981d7ee4fbb482eeff80e682c452b1.pdf) |
+| 17 | 任天堂传奇：游戏产业之王者归来 | 20.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/7f8c575b79e9895fcff8680bd51bc35f.pdf) |
+| 18 | 区块链供应链金融 | 175.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/242a24110587a80f7d7460053e9d5232.pdf) |
+| 19 | 博弈论 | 5.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/e25abbe9a69855de9a7385d9bf0e3ac2.pdf) |
+| 20 | 历史上最伟大的10个方程 | 17.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/069f77450fb253337e60ce2d4f59dbcf.pdf) |
+| 21 | 可能与不可能的边界：P NP问题趣史 | 5.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/e15a7d3137affaf676eecb80c0c77661.pdf) |
+| 22 | 学习R | 31.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/227d91d92f8219851d8992da07b069f1.pdf) |
+| 23 | 学习正则表达式 | 16.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/ac3f440a07a5f7e88ca96053855eb5fe.pdf) |
+| 24 | 实战Cradle | 44.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/4ccb3d1aecd38d26d290b078936abf22.pdf) |
+| 25 | 度量：一首献给数学的情歌 | 10.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/9c22cbd7fab9b4c662f10484c145a310.pdf) |
+| 26 | 建筑中的数学之旅 | 32.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/33deb73efc5e44a25a0100adf8e81c7e.pdf) |
+| 27 | 微积分的历程：从牛顿到勒贝格 | 7.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/277fab0ec88e0212ee80217bacca1642.pdf) |
+| 28 | 思考的乐趣：Matrix67数学笔记 | 8.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/b32fbf104aa0913238eb3b1d85275d60.pdf) |
+| 29 | 揭示宇宙奥秘的13个常数 | 19.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/82cf3383005ff1e719759a31fa93e9e8.pdf) |
+| 30 | 数学那些事儿 | 17.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/f4c2b6dd250dfcca9152946870fc437e.pdf) |
+| 31 | 有趣的统计：75招学会数据分析 | 10.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/b325e3591e948780718bab3b01d2c6c4.pdf) |
+| 32 | 架构之美 | 51.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1659a11025f25caa4976de68820ea6d6.pdf) |
+| 33 | 架构整洁之道-Robert C.Martin | 7.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/857b0b87688c8e4bc66acef395128c3b.pdf) |
+| 34 | 泛函分析基础 | 6.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/a4b96db9c89ccff5b3aa9dedc345a2b8.pdf) |
+| 35 | 浴缸里的惊叹：256道让你恍然大悟的趣题 | 13.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1d024215c355d514f9404b9f4a1386d1.pdf) |
+| 36 | 深入浅出区块链-陈浩 | 23.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/bdc64b07d25305fb5494ee1e279d3584.pdf) |
+| 37 | 矩阵分析 | 36.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/01310798e991ccdc17639a2fa46413a1.pdf) |
+| 38 | 程序员必读之软件架构 | 13.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/d41b38b08f51ea22040ef81356dac989.pdf) |
+| 39 | 程序员自我修养 | 30.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/7b55c40cad019de0203aae7e11b06dff.pdf) |
+| 40 | 程序员面试逻辑题解析 | 20.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/e23f64f35fd330b870915bfac47d96e2.pdf) |
+| 41 | 简约之美：软件设计之道 | 6.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/8b8c10110b95d78270823a12fd050f85.pdf) |
+| 42 | 系统化思维导论 | 21.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/3094729e783bbe9ff280e2e21f84442b.pdf) |
+| 43 | 统计思维：程序员数学之概率统计（第2版） | 11.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/c8ea8487d7c350738d406db17b1bae65.pdf) |
+| 44 | 编程之美-微软技术面试心得 | 170.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/2bff7ed588d6371419dfc0a8b4b5f701.pdf) |
+| 45 | 编程之美 | 36.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/9fd0578295e507ea8afd9a5686480e8f.pdf) |
+| 46 | 编程珠玑第2版 | 43.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/bbd6ae8eb5fc01fff1e599d9915c1f3a.pdf) |
+| 47 | 自然计算：DNA、量子比特和智能机器的未来 | 22.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/214ecab4cbafd8cb13d5dedeeb054127.pdf) |
+| 48 | 计算机科学中的数学：信息与智能时代的必修课<br />(Eric Lehman, F Thomson Leighton, Albert R Meyer etc.) | 205.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1072491655bb952a49bf8b07b9efe7b6.pdf) |
+| 49 | 计算的本质：深入剖析程序和计算机 | 19.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/0c1b99ccac0154f174f948b6547ea57f.pdf) |
+| 50 | 设计模式之美-王争 | 57.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/fc972cebb5abdc42a3b9cda20e8ffe6d.pdf) |
+| 51 | 证明达尔文：进化和生物创造性的一个数学理论 | 7.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/2365d3bd42140c78a33872def3828ae9.pdf) |
+| 52 | 调试九法：软硬件错误的排查之道 | 11.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/eecbc08513a459d6c5a96b09eedd0783.pdf) |
+| 53 | 软件之道——软件开发争议问题剖析 | 25.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/729888cc5c336cd19b5b0ece34fe9570.pdf) |
+| 54 | 软件开发与创新：ThoughtWorks文集（续集）<br />（PDF 代码为图片格式） | 5.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/826ded4a847fd831efd0f4817cc752cb.pdf) |
+| 55 | 软件开发沉思录：ThoughtWorks文集<br />（PDF代码为图片格式） | 6.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/5224fd6b22750bc02741c1686f6b5f85.pdf) |
+| 56 | 软件故事：谁发明了那些经典的编程语言 | 9.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/e4f1b47fc4a1fd7eaaba523cb73495ec.pdf) |
+| 57 | 软件架构设计第2版 | 3.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/c9a09d90ee44f4c4dab99e8a89978d2c.pdf) |
+| 58 | 软件架构设计程序员向架构师转型必备 | 27.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/80501888e26769a3bcf53652aa7d51bd.pdf) |
+| 59 | 软件测试实战：微软技术专家经验总结 | 20.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/978b7b88d17fbe9102ece496a273d82e.pdf) |
+| 60 | 软件调试的艺术（PDF代码为图片格式） | 15.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/16c295ce07fdbdb70b774549788588fd.pdf) |
+| 61 | 迷茫的旅行商：一个无处不在的计算机算法问题 | 41.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/03da21c24d42fb4d4aad1c01b55866bd.pdf) |
+| 62 | 重构：改善既有代码的设计 | 157.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1a284b69b3647e078f3a890087f60897.pdf) |
 
 </details>
 
