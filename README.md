@@ -199,9 +199,9 @@ Android 源码、进阶、音视频。
 | 37 | 解析卷积神经网络—深度学习实践手册 | 49.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/376021eed8647512e3e1e0b1a58fdff3.pdf) |
 | 38 | 迁移学习简明手册 | 3.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/b3f8921b1a6a9743f55e45b6772e4563.pdf) |
 | 39 | 面向机器智能的TensorFlow实践 | 24.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/f108f5bdfb89b1d47a7cbb484d932ebe.pdf) |
-| 40 | 机器学习实践：测试驱动的开发方法 | 18.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/5d3aad6273d7533a3a457650c598a2de.pdf) |
-| 41 | 终极算法 | 2.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/fc73b2b5473a724df5c0b00a891d1bde.pdf) |
-| 42 | 智能方法及应用 | 48.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1896e9a229148643cf9dcbee71d290c9.pdf) |
+| 40 | 机器学习实践：测试驱动的开发方法 | 18.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/5d3aad6273d7533a3a457650c598a2de.pdf) |
+| 41 | 终极算法 | 2.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/fc73b2b5473a724df5c0b00a891d1bde.pdf) |
+| 42 | 智能方法及应用 | 48.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/1896e9a229148643cf9dcbee71d290c9.pdf) |
 
 </details>
 
@@ -255,7 +255,7 @@ Android 源码、进阶、音视频。
 | 9 | 编译原理 | 55.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/a369ca8b8efcd4d2ceb853faa54e5642.pdf) |
 | 10 | 计算机程序的构造和解释第2版 | 417.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/4556d0b5f9e9ffcab5d03b56e7b74fec.pdf) |
 | 11 | 计算机组成与体系结构：性能设计第8版 | 259.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/9c0df958cc2e4cee2312d26012450daf.pdf) |
-| 12 | 汇编语言程序设计 | 270.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/5260e31755d53e64aef94cd27339e005.pdf) |
+| 12 | 汇编语言程序设计 | 270.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/5260e31755d53e64aef94cd27339e005.pdf) |
 
 </details>
 
@@ -322,7 +322,7 @@ JS、CSS、浏览器、性能优化。
 | 14 | 瞬间之美：Web界面设计如何让用户心动 | 22.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/frontend/3e57e17da9166fe4632c437d11de4701.pdf) |
 | 15 | 网站搜索设计：兼顾SEO及可用性的网站设计心得 | 21.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/frontend/90198d8ffc526822d27e5880c3284189.pdf) |
 | 16 | 高性能 JAVASCRIPT | 52.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/frontend/434bb540ba80f1a441ce9a932ced1e74.pdf) |
-| 17 | 数据可视化实战：使用D3设计交互式图表 | 7.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/6490ebf66cfbb38d166c758d0dfd788f.pdf) |
+| 17 | 数据可视化实战：使用D3设计交互式图表 | 7.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/frontend/6490ebf66cfbb38d166c758d0dfd788f.pdf) |
 
 </details>
 
@@ -344,7 +344,7 @@ HTTP、TCP/IP、网络协议。
 | 9 | 计算机网络 | 67.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/http/86e44f660407d12d5c3899e6cc3b83d4.pdf) |
 | 10 | 计算机网络教程：自顶向下方法 | 30.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/http/a418fe27153d5571ef312c06aa4f5230.pdf) |
 | 11 | 趣谈网络协议-刘超 | 72.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/http/2c2a37b6947f2b225f3b36d5b839d310.pdf) |
-| 12 | 深入理解计算机网络 | 492.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/system/35de8b0537f73524c9a6b038d8a3aa09.pdf) |
+| 12 | 深入理解计算机网络 | 492.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/http/35de8b0537f73524c9a6b038d8a3aa09.pdf) |
 
 </details>
 
@@ -379,11 +379,11 @@ Spark、Hadoop、数据中台。
 | 8 | 强化学习在阿里的技术演进与业务创新 | 19.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/bigdata/3be8d656c0af2dd99e07cda27d184be3.pdf) |
 | 9 | 推荐系统实践 | 20.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/bigdata/60c2cac51693de6ab3b77df7e6137e9b.pdf) |
 | 10 | 白话大数据与机器学习 | 71.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/bigdata/623fd8f45e262432677900e007dbc1bf.pdf) |
-| 11 | Mahout实战（PDF代码为图片格式） | 13.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/53990abdb7aae1e1db2db5c47a62a20e.pdf) |
-| 12 | 数据科学实战 | 64.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/dce3cc083bb22f0134f7dc431317a51d.pdf) |
-| 13 | 命令行中的数据科学 | 11.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/9db64e63f3f81de54d3c05684831f1b9.pdf) |
-| 14 | Spark高级数据分析 | 18.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/ai/c2ee7b797c560bebfe7d34731ddd1d08.pdf) |
-| 15 | 数据挖掘概念与技术 | 447.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/algo/b9eabaf6c220887f14a3affe9d0c1bea.pdf) |
+| 11 | Mahout实战（PDF代码为图片格式） | 13.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/bigdata/53990abdb7aae1e1db2db5c47a62a20e.pdf) |
+| 12 | 数据科学实战 | 64.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/bigdata/dce3cc083bb22f0134f7dc431317a51d.pdf) |
+| 13 | 命令行中的数据科学 | 11.2 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/bigdata/9db64e63f3f81de54d3c05684831f1b9.pdf) |
+| 14 | Spark高级数据分析 | 18.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/bigdata/c2ee7b797c560bebfe7d34731ddd1d08.pdf) |
+| 15 | 数据挖掘概念与技术 | 447.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/bigdata/b9eabaf6c220887f14a3affe9d0c1bea.pdf) |
 
 </details>
 
@@ -399,18 +399,18 @@ Spark、Hadoop、数据中台。
 | 3 | 产品经理那些事儿 | 18.6 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/a2c5c92675ebad53bdab66bff326383e.pdf) |
 | 4 | 产品经理面试宝典 | 11.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/6cb5ca696d9419a44ad82d2a9259899b.pdf) |
 | 5 | 亲爱的界面——让用户乐于使用、爱不释手 | 13.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/e145d9db198272dff420fdbd8faa3681.pdf) |
-| 6 | 结网@改变世界的互联网产品经理（修订版） | 31.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/57aab24e028bf69cfe30ecf11cd8e63b.pdf) |
-| 7 | 谷歌和亚马逊如何做产品 | 6.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/c21ca817fa56c21afcc61abb068719ff.pdf) |
-| 8 | 影响力：让网站内容打动访客 | 10.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/adf641bea3dce3eb133d56dd3519f917.pdf) |
-| 9 | 影响地图：让你的软件产生真正的影响力 | 5.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/b72682df863a990a92eb0dfdd531c72e.pdf) |
-| 10 | 微交互：细节设计成就卓越产品 | 11.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/2e93f0c74d9338c3016ad34d61f480a9.pdf) |
-| 11 | 易用为王：改进产品设计的10个策略 | 44.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/b5468cf583808551dd98256a31d8c0a3.pdf) |
-| 12 | 简约至上 | 26.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/5ccd96eccc079a28a5b753e2e98d767d.pdf) |
-| 13 | 贴心设计：打造高可用性的移动产品 | 40.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/79d6adabfaebe36f61d5e78b9855ea15.pdf) |
-| 14 | 精益设计：设计团队如何改善用户体验 | 11.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/1d75e56bdf1a50b1f5dc123b899a81d3.pdf) |
-| 15 | 图解网站分析（修订版）：让流量倍增的网站<br />优化方法 | 12.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/4ee863e4214ffc256f7248b90de0d970.pdf) |
-| 16 | 精益数据分析 | 19.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/c05b300aa1403325cea0a31aa55f2a3d.pdf) |
-| 17 | 视不可当：信息图与可视化传播 | 29.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/general/f1a6d160345e7c2a02437a292fb8c6a2.pdf) |
+| 6 | 结网@改变世界的互联网产品经理（修订版） | 31.4 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/57aab24e028bf69cfe30ecf11cd8e63b.pdf) |
+| 7 | 谷歌和亚马逊如何做产品 | 6.0 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/c21ca817fa56c21afcc61abb068719ff.pdf) |
+| 8 | 影响力：让网站内容打动访客 | 10.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/adf641bea3dce3eb133d56dd3519f917.pdf) |
+| 9 | 影响地图：让你的软件产生真正的影响力 | 5.1 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/b72682df863a990a92eb0dfdd531c72e.pdf) |
+| 10 | 微交互：细节设计成就卓越产品 | 11.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/2e93f0c74d9338c3016ad34d61f480a9.pdf) |
+| 11 | 易用为王：改进产品设计的10个策略 | 44.3 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/b5468cf583808551dd98256a31d8c0a3.pdf) |
+| 12 | 简约至上 | 26.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/5ccd96eccc079a28a5b753e2e98d767d.pdf) |
+| 13 | 贴心设计：打造高可用性的移动产品 | 40.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/79d6adabfaebe36f61d5e78b9855ea15.pdf) |
+| 14 | 精益设计：设计团队如何改善用户体验 | 11.8 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/1d75e56bdf1a50b1f5dc123b899a81d3.pdf) |
+| 15 | 图解网站分析（修订版）：让流量倍增的网站<br />优化方法 | 12.5 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/4ee863e4214ffc256f7248b90de0d970.pdf) |
+| 16 | 精益数据分析 | 19.9 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/c05b300aa1403325cea0a31aa55f2a3d.pdf) |
+| 17 | 视不可当：信息图与可视化传播 | 29.7 MB | [下载](https://github.com/NoGirlfriendFoundException/OpenLibrary/releases/download/product/f1a6d160345e7c2a02437a292fb8c6a2.pdf) |
 
 </details>
 
